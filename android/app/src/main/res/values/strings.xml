@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jewel Club Atel Er</string>
+    <string name="app_title">JEWEL CLUB ATELIER</string>
+    <string name="splash_subtitle">CUT · COLOUR · COMMISSION</string>
+    <string name="loading">LOADING</string>
+
+    <string name="cd_logo">Jewel Club Atelier crest</string>
+    <string name="cd_pause">Pause the bench</string>
+    <string name="cd_craft_mark">Craft points mark</string>
+    <string name="cd_seal">Sealed piece</string>
+    <string name="cd_stone">%1$s %2$s stone</string>
+    <string name="cd_locked">Locked commission</string>
+
+    <string name="menu_tagline">SORT THE STONES. FILL THE COMMISSION.</string>
+    <string name="menu_disclaimer">FICTIONAL CRAFT POINTS · NO REAL-MONEY WAGERS</string>
+    <string name="play">PLAY</string>
+    <string name="levels">LEVELS</string>
+    <string name="atelier">ATELIER</string>
+    <string name="game_rules">GAME RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="stat_craft_best">CRAFT BEST</string>
+    <string name="stat_level">LEVEL</string>
+    <string name="stat_rooms">ROOMS</string>
+
+    <string name="level_label">LEVEL %1$d</string>
+    <string name="fraction">%1$d/%2$d</string>
+    <string name="moves_state">%1$d MOVES LEFT</string>
+    <string name="flaws_state">%1$d OF %2$d FLAWS</string>
+    <string name="craft_state">%1$d CRAFT POINTS</string>
+    <string name="tray_state">%1$s %2$s TRAY, %3$d OF %4$d</string>
+    <string name="chain_label">CHAIN x%1$d</string>
+    <string name="loupe">LOUPE x%1$d</string>
+    <string name="hint">HINT</string>
+    <string name="game_hint">TAP A STONE THAT MATCHES A TRAY</string>
+    <string name="preparing">PREPARING THE BENCH</string>
+    <string name="mosaic_title">COMMISSION</string>
+    <string name="mark_complete">✓</string>
+    <string name="star_mark">★</string>
+
+    <string name="cut_round">ROUND</string>
+    <string name="cut_pear">PEAR</string>
+    <string name="cut_step">STEP</string>
+    <string name="stone_ruby">RUBY</string>
+    <string name="stone_emerald">EMERALD</string>
+    <string name="stone_sapphire">SAPPHIRE</string>
+    <string name="stone_topaz">TOPAZ</string>
+    <string name="pair_label">%1$s · %2$s</string>
+
+    <string name="result_win">COMMISSION COMPLETE</string>
+    <string name="result_moves">THE BENCH RAN COLD</string>
+    <string name="result_flaws">TOO MANY FLAWS</string>
+    <string name="result_empty">NO STONES SET THIS ROUND</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="next_level">NEXT LEVEL</string>
+    <string name="menu">MENU</string>
+    <string name="stat_craft">CRAFT</string>
+    <string name="stat_chain">BEST CHAIN</string>
+    <string name="stat_renovation">RENOVATION</string>
+
+    <string name="back">BACK</string>
+    <string name="levels_caption">12 COMMISSIONS</string>
+    <string name="locked">LOCKED</string>
+    <string name="level_state">COMMISSION %1$d, %2$d STARS</string>
+
+    <string name="room_velvet">VELVET SALON</string>
+    <string name="room_vault">GILDED VAULT</string>
+    <string name="room_mosaic">MOSAIC HALL</string>
+    <string name="room_lounge">MOONSTONE LOUNGE</string>
+    <string name="bonus_velvet">+3 STARTING MOVES</string>
+    <string name="bonus_vault">+1 STARTING LOUPE</string>
+    <string name="bonus_mosaic">ONE STONE FEWER PER TRAY</string>
+    <string name="bonus_lounge">CHAIN BONUS FROM 2</string>
+    <string name="renovate">RENOVATE</string>
+    <string name="room_done">COMPLETE ✓</string>
+    <string name="cost_label">COST %1$d</string>
+    <string name="atelier_empty">FINISH A COMMISSION TO EARN RENOVATION POINTS</string>
+    <string name="stage_state">STAGE %1$d OF %2$d</string>
+
+    <string name="rules_title">HOW THE BENCH WORKS</string>
+    <string name="rules_one">1. READ THE COLOUR OF EACH STONE.</string>
+    <string name="rules_two">2. READ THE CUT BADGE IN THE CORNER.</string>
+    <string name="rules_three">3. SET ONLY STONES A TRAY ASKED FOR.</string>
+    <string name="rules_four">4. THREE FLAWS CLOSE THE BENCH.</string>
+    <string name="rules_legend">CUTS AND SEALS</string>
+    <string name="close">CLOSE</string>
+
+    <string name="set_cut_labels">CUT LABELS</string>
+    <string name="set_highlight">HIGHLIGHT MATCHES</string>
+    <string name="set_motion">REDUCED MOTION</string>
+    <string name="switch_on">ON</string>
+    <string name="switch_off">OFF</string>
+
+    <string name="pause_title">BENCH PAUSED</string>
+    <string name="resume">RESUME</string>
+</resources>
